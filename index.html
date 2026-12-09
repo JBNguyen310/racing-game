@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#1b1f2a" />
+  <meta name="description" content="Game đua xe 2D đơn giản: né xe địch, ghi điểm cao nhất." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Đua Xe 2D</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="hud">
+      <span>Điểm: <strong id="score">0</strong></span>
+      <span>Cao nhất: <strong id="best">0</strong></span>
+    </div>
+    <canvas id="game" width="400" height="700"></canvas>
+
+    <div id="start-screen" class="overlay">
+      <h1>Đua Xe 2D</h1>
+      <p>Né các xe đang lao tới.<br />Dùng phím ← → hoặc chạm nửa trái / phải màn hình.</p>
+      <button id="start-btn" type="button">Bắt đầu</button>
+    </div>
+
+    <div id="gameover-screen" class="overlay hidden">
+      <h1>Game Over</h1>
+      <p>Điểm: <strong id="final-score">0</strong></p>
+      <p>Cao nhất: <strong id="final-best">0</strong></p>
+      <p id="new-record" class="hidden">🏆 Kỷ lục mới!</p>
+      <button id="restart-btn" type="button">Chơi lại</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
